@@ -1,6 +1,33 @@
 {
-  "schema_version": 1,
+  "apps": [
+    {
+      "author": "AppImage Port",
+      "category": "Mídia",
+      "download_url": "https://github.com/Diegopam/byos-store-community/releases/download/pkg-appimage-audacity-4-portable-v1.0.0/appimage-audacity-4-portable-1.0.0.byt",
+      "format": "BYOSPKG3",
+      "icon": "icons/appimage-audacity-4-portable.png",
+      "id": "appimage-audacity-4-portable",
+      "max_byos_version": null,
+      "min_byos_version": "2026.12.14",
+      "path": "packages/appimage-audacity-4-portable-1.0.0.byt",
+      "permissions": [
+        "ui.notify",
+        "sys.gpu",
+        "audio",
+        "network",
+        "fs.read",
+        "fs.write",
+        "system.exec"
+      ],
+      "publisher_github": "Diegopam",
+      "sha256": "40448a948c911d2c51eb59d5b083fd876caae963a1dbf2ded11bbe859a71c70a",
+      "size_bytes": 128306972.0,
+      "summary": "Gravar e editar arquivos de áudio",
+      "title": "Audacity 4 Portable",
+      "version": "1.0.0"
+    }
+  ],
   "channel": "community",
-  "updated_at": "2026-12-14T18:06:35Z",
-  "apps": []
+  "schema_version": 1.0,
+  "updated_at": "2026-12-14T19:10:31Z"
 }
