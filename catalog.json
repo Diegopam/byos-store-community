@@ -25,9 +25,35 @@
       "summary": "Gravar e editar arquivos de áudio",
       "title": "Audacity 4 Portable",
       "version": "1.0.0"
+    },
+    {
+      "author": "AppImage Port",
+      "category": "Desenvolvimento",
+      "download_url": "https://github.com/Diegopam/byos-store-community/releases/download/pkg-appimage-datacraft-v1.0.0/appimage-datacraft-1.0.0.byt",
+      "format": "BYOSPKG3",
+      "icon": "icons/appimage-datacraft.png",
+      "id": "appimage-datacraft",
+      "max_byos_version": null,
+      "min_byos_version": "2026.12.14",
+      "path": "packages/appimage-datacraft-1.0.0.byt",
+      "permissions": [
+        "ui.notify",
+        "sys.gpu",
+        "audio",
+        "network",
+        "fs.read",
+        "fs.write",
+        "system.exec"
+      ],
+      "publisher_github": "Diegopam",
+      "sha256": "b73a499c3462c0e34b4e07ca4a1163ee7c2664d428e8d897a7f4b4ad65629d4c",
+      "size_bytes": 28281325.0,
+      "summary": "Database manager",
+      "title": "DataCraft",
+      "version": "1.0.0"
     }
   ],
   "channel": "community",
   "schema_version": 1.0,
-  "updated_at": "2026-12-14T19:10:31Z"
+  "updated_at": "2026-12-20T11:38:26Z"
 }
